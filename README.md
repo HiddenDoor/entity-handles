@@ -35,12 +35,6 @@ Python 3.10 or newer. Install from GitHub; the package is not on PyPI.
 pip install git+https://github.com/HiddenDoor/entity-handles
 ```
 
-While the repository is private, you need access to it, and SSH is the simplest way in:
-
-```bash
-pip install git+ssh://git@github.com/HiddenDoor/entity-handles
-```
-
 ## Use
 
 ```python
@@ -137,4 +131,4 @@ The tests run the Python examples in this README.
 
 ## License
 
-Not chosen yet. Until there is a `LICENSE` file, all rights are reserved by Hidden Door.
+[Apache 2.0](LICENSE). Copyright 2026 Hidden Door, Inc.
